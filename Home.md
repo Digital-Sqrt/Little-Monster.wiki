@@ -1,5 +1,6 @@
-![MOSTERFET](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/MOSTER_FET_LOGO_WEB.jpg)
-Welcome to the MOSTERFET wiki!
+![GitHub Logo](/Media/Digital_Sqrt_Logo.png)
+![GitHub Logo](/Media/Little_Monster_Logo.png)
+Welcome to the Little Monster wiki!
 
 # Intro
 The MOSTERFET was designed to meet the need for a low cost high power driver for 3d printer Hotend or and heated beds. We wanted a good quality product and recognized the need for more than one channel.  Many printers are coming out with multiple hotend's and heated bed zones.
