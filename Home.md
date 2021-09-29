@@ -1,5 +1,5 @@
-![GitHub Logo](/Media/Digital_Sqrt_Logo.png)
-![GitHub Logo](/Media/Little_Monster_Logo.png)
+![Picture](/Media/Digital_Sqrt_Logo.png)
+![Picture](/Media/Little_Monster_Logo.png)
 Welcome to the Little Monster wiki!
 
 # Intro
