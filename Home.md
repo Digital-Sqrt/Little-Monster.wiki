@@ -1,5 +1,5 @@
 ![Picture](/Media/Digital_Sqrt_Logo.png)
-![Picture](Little-Monster/Media/Little_Monster_Logo.png)
+![Picture](/Media/Little_Monster_Logo.png)
 Welcome to the Little Monster wiki!
 
 # Intro
