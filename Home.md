@@ -1,5 +1,6 @@
-![Picture](/Media/Digital_Sqrt_Logo.png)
+![Picture](https://github.com/Digital-Sqrt/Little-Monster/blob/master/Media/Digital%20Sqrt%20Logo_small.png)
 ![Picture](https://github.com/Digital-Sqrt/Little-Monster/blob/master/Media/Little_Monster_Logo.png)
+
 Welcome to the Little Monster wiki!
 
 # Intro
