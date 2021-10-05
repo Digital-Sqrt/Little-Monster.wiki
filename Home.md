@@ -5,12 +5,12 @@
 Welcome to the Little Monster wiki!
 
 # Intro
-The MOSTERFET was designed to meet the need for a low cost high power driver for 3d printer Hotend or and heated beds. We wanted a good quality product and recognized the need for more than one channel.  Many printers are coming out with multiple hotend's and heated bed zones.
+The Little-Monster was designed to meet the need for a low cost high power driver for 3d printer Hotend or and heated beds. We wanted a good quality product and recognized the need for more than one channel.  Many printers are coming out with multiple hotend's and heated bed zones.
 
 If you would like to know our design process please see our Inscructable Article written by our Design Enganeer Adrian West.
 [(HERE)](https://www.instructables.com/MOSTER-FET-Dual-500Amp-40-Volt-MOSFET-3d-Printer-H/)
 
-We recognize that 60Amps is is more than over kill for most heated beds.  More like nuking a dead horse.  But there in lies some of the problem with specifying current draw for a device like this.  The real test is total resistance of the contacts when the MOSFET is on!  The MOSTERFET has less then 2mOhms of on resistance at 20 Amps.  
+We recognize that 60Amps is is more than over kill for most heated beds.  More like nuking a dead horse.  But there in lies some of the problem with specifying current draw for a device like this.  The real test is total resistance of the contacts when the MOSFET is on!  The Little-Monster has less then 2mOhms of on resistance at 20 Amps.  Whats why we don't need a large heat sink.  The power loss across the MOSFET is very small.  
 
 
 # Theory of Operation
@@ -31,22 +31,22 @@ Note:  Some users are confused at the size of green trigger connector. It is a v
 Even though the output on the Printer Main Board was designed for several amps it will only deliver what is needed.
 
 # Power Supply Configurations
-There are two basic power supply configurations for the MOSTERFET. Single-Supply and Duel-Supply.
+There are two basic power supply configurations for the Little-Monster. Single-Supply and Duel-Supply.
 
 ## Dual Supply Operation
-Below the power is configured with two power supplies.  One of the power supplies is connected to the Printer Main Board and the other is connected to the MOSTERFET.
+Below the power is configured with two power supplies.  One of the power supplies is connected to the Printer Main Board and the other is connected to the Little-Monster.
 
 ![Dual Supply](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Dual%20Supply.png)
 
-Notice that the ground of the MOSTERFET and the Printer Main board are completely different.  That is the advantage of optical isolation.  Large power surges (like switching a heated bed) don’t affect the Printer Main Board.  
+Notice that the ground of the Little-Monster and the Printer Main board are completely different.  That is the advantage of optical isolation.  Large power surges (like switching a heated bed) don’t affect the Printer Main Board.  
 
-The second advantage is that the MOSTERFET can use a voltage that is greater than the Printer Main Board’s specified value.  
+The second advantage is that the Little-Monster can use a voltage that is greater than the Printer Main Board’s specified value.  
 
 ## Single supply Operation
 Below is how you would configure the printer with one supply.   
 ![Sigle Supply](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Single%20Supply.png)
 
-The down side of this configuration is both the MOSTERFET and the Printer Main Board must be rated to use the voltage supplied.    
+The down side of this configuration is both the Little-Monster and the Printer Main Board must be rated to use the voltage supplied.    
 
 
 # Over Driving Your Heated Bed
@@ -56,11 +56,11 @@ But therein lies one of the big issues.  If your heated bed can reach 130 degree
 
 Now; if you have a heated bed that is toping out at 90 degrees C with 12v.  You may want to run it with 16v.  Your top end would be right around 120 degrees C.  Not nearly as scary; but you could be exceeding the spec’s of your heated bed.
 
-However, we also recognize the MOSTERFET lends itself to this kind of activity.  With that thought, there are some issues that need to be addressed.  
+However, we also recognize the Little-Monster lends itself to this kind of activity.  With that thought, there are some issues that need to be addressed.  
 
 1. Your temperature-sensing device can’t save you from disaster.  It provides feedback to the control board.  If it breaks, the control board can turn on the heated bed to full.   If your firmware supports detecting a damaged sensing unit, TURN IT ON!
 
-2. Add a fuse to the power line going to the MOSTERFET.   This is a good idea anyway.  But if things go badly, hopefully the fuse will blow before something else bad happens.
+2. Add a fuse to the power line going to the Little-Monster.   This is a good idea anyway.  But if things go badly, hopefully the fuse will blow before something else bad happens.
 
 3. Add a thermal switch.   This is an extra sensor to provide redundancy.  Again, if both sensors break then you are back to the original problem. 
 
@@ -78,14 +78,14 @@ Consider this.  If you have a heated bed that is rated for 12v and it draws 12A,
  
 What size wire should you be using?  That is easy.  Consult an automotive wire gauge chart.  
 
-The automotive charts suggests a wire between 14-10 AWG.  That depends on the length of the wire used.   With a 14 AWG wire, there are 6 feet of length before needing to move to the next size gauge.  (That’s 3 feet of power and 3 feet of ground.)  If your power supply, MOSTERFET, and heated bed are all very close to each other, 14 AWG will work.   
+The automotive charts suggests a wire between 14-10 AWG.  That depends on the length of the wire used.   With a 14 AWG wire, there are 6 feet of length before needing to move to the next size gauge.  (That’s 3 feet of power and 3 feet of ground.)  If your power supply, Little-Monster, and heated bed are all very close to each other, 14 AWG will work.   
 
 **We recommend 12 AWG wire.  It’s a good balance between line loss and size.**
 
 # Installation
 ## Mounting
 The Mosterfet has a similar mounting patter and size to many of the common MOSFT board in the market.
-Below are the dimensions of the MOSTERFET board.   It will fit in a good many different brackets found on Thingiverse.  Such as https://www.thingiverse.com/thing:2018906
+Below are the dimensions of the Little-Monster board.   It will fit in a good many different brackets found on Thingiverse.  Such as https://www.thingiverse.com/thing:2018906
 
 ## Installation Wiring
 If you have a connector kit you will need to solder some wire onto the TX60 connectors.  We recommend AWG 12 - AWG 12 wire for this job.  You can use this video (HERE) if you have never soldered these connectors before.
