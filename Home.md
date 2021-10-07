@@ -15,13 +15,13 @@ We recognize that 60Amps is is more than over kill for most heated beds.  More l
 
 # Theory of Operation
 ![](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Common%20usage%20(tided%20to%20FET).PNG)
-The MOSTERFET uses an optically isolated transistor to turn on the MOSFET.  This allows the MOSFET to be turned on in a variety of ways.  It also allows the heated bed to operate at a different voltage than the main control board.
+The Little-Monster uses an optically isolated transistor to turn on the MOSFET.  This allows the MOSFET to be turned on in a variety of ways.  It also allows the heated bed to operate at a different voltage than the main control board.
 
-When the trigger on the MOSTERFET is supplied with 5mA, the output MOSFET will turn on.  If you notice U1 (TLP182) it has 2 LED’s going in opposite directions.  This makes the polarity of the heated bed output unimportant.  One of the 2 LED’s is going to turn on the output driver no matter how you wire it.
+When the trigger on the Little-Monster is supplied with 5mA, the output Little-Monster will turn on.  If you notice U1 (TLP182) it has 2 LED’s going in opposite directions.  This makes the polarity of the heated bed output unimportant.  One of the 2 LED’s is going to turn on the output driver no matter how you wire it.
 
 When the LED turns on, the light from the LED causes Q1 to conduct. 
 
-Basically, instead of the heated bed being the load on the controller board, the MOSTERFET’s trigger circuit is.  Most users will be using this configuration.
+Basically, instead of the heated bed being the load on the controller board, the Little-Monster's trigger circuit is.  Most users will be using this configuration.
 
 
 ![Ttigger connector](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/Green_connector.png)
