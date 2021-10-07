@@ -89,11 +89,9 @@ The Mosterfet has a similar mounting patter and size to many of the common MOSFT
 Below are the dimensions of the Little-Monster board.   It will fit in a good many different brackets found on Thingiverse.  Such as https://www.thingiverse.com/thing:2018906
 
 ## Installation Wiring
-If you have a connector kit you will need to solder some wire onto the TX60 connectors.  We recommend AWG 12 - AWG 12 wire for this job.  You can use this video (HERE) if you have never soldered these connectors before.
+If you have a connector kit you should have everything you need to wire the Little-Monster.   We solder the terminals on the ends of the wire.  However these same terminal can be crimped.  The heat shrink we provide is not shown so you can see the connections.
 
-This diagram is the most common printer connection.  XT-60 Connectors polarity are marked on the board and on the connectors.    The polarity on the green screw terminals does not matter.
 
-Bothe MOSFET channels are completely isolated.   You don’t need two power supplies.  However you must power both channels. 
 ![How to wire Little-Monster](https://github.com/Digital-Sqrt/Little-Monster/blob/master/Media/Little%20Monster%20-%20Wiring.png)
 
 # Little-Monster Electrical Specifications
