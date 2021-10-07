@@ -93,9 +93,9 @@ If you have a connector kit you will need to solder some wire onto the TX60 conn
 This diagram is the most common printer connection.  XT-60 Connectors polarity are marked on the board and on the connectors.    The polarity on the green screw terminals does not matter.
 
 Bothe MOSFET channels are completely isolated.   You don’t need two power supplies.  However you must power both channels. 
-![How to wire MOSTERFET](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/How_to_wire.png)
+![How to wire Little-Monster](https://github.com/Digital-Sqrt/Little-Monster/blob/master/Media/Little%20Monster%20-%20Wiring.png)
 
-# MOSTERFET Electrical Specifications
+# Little-Monster Electrical Specifications
 ![MOSTERFET Electrical Specifications](https://github.com/Digital-Sqrt/MOSTERFET/blob/master/Media/specs_02.png)
 
 
