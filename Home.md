@@ -68,7 +68,7 @@ However, we also recognize the Little-Monster lends itself to this kind of activ
 Again, we don’t recommend this.  You are on your own.  If your printer catches fire ……. we told you so. 
 
 # Wire Sizing
-Wire is probably the most miss-understood part in the DIY 3D printer market.  We should talk about what ratings are used when specifying the wire to use in an application.
+Wire is probably the most miss-understood topic in the DIY 3D printer market.  We should talk about what ratings are used when specifying the wire to use in an application.
 
 Voltage – This is really specifying how good the insulation is.  The higher the voltage, the thicker the insulation is going to be. 
 
