@@ -3,12 +3,12 @@
 Welcome to the Little Monster wiki!
 
 # Intro
-The Little-Monster was designed to meet the need for a low cost high power driver for 3d printer Hotend or and heated beds. We wanted a good quality product and recognized the need for more than one channel.  Many printers are coming out with multiple hotend's and heated bed zones.
+The Little-Monster was designed to meet the need for a low cost high power driver for 3d printer Hotend or and heated beds. We wanted a good quality product that you can rely on.
 
-If you would like to know our design process please see our Inscructable Article written by our Design Enganeer Adrian West.
+If you would like to know our design process please see our Inscructable Article written by our Design Engineer Adrian West.
 [(HERE)](https://www.instructables.com/MOSTER-FET-Dual-500Amp-40-Volt-MOSFET-3d-Printer-H/)
 
-We recognize that 60Amps is is more than over kill for most heated beds.  More like nuking a dead horse.  But there in lies some of the problem with specifying current draw for a device like this.  The real test is total resistance of the contacts when the MOSFET is on!  The Little-Monster has less then 2mOhms of on resistance at 20 Amps.  Whats why we don't need a large heat sink.  The power loss across the MOSFET is very small.  
+We recognize that 60Amps is is more than over kill for most heated beds.  More like nuking a dead horse.  But there in lies some of the problem with specifying current draw for a device like this.  The real test is total resistance of the contacts when the MOSFET is on!  The Little-Monster has less then 2mOhms of on resistance at 20 Amps.  That is why we don't need a large heat sink.  The power loss across the MOSFET is very small.  
 
 
 # Theory of Operation
