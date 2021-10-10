@@ -87,7 +87,7 @@ The Mosterfet has a similar mounting patter and size to many of the common MOSFT
 Below are the dimensions of the Little-Monster board.   It will fit in a good many different brackets found on Thingiverse.  Such as https://www.thingiverse.com/thing:2018906
 
 ## Installation Wiring
-If you have a connector kit you should have everything you need to wire the Little-Monster.   We solder the terminals on the ends of the wire.  However these same terminal can be crimped.  The heat shrink we provide is not shown so you can see the connections.
+If you have our wiring kit then you should have everything you need to wire the Little-Monster.   We solder the terminals on the ends of the wire.  However these same terminal can be crimped.  The heat shrink we provide is not shown so you can see the connections.
 
 
 ![How to wire Little-Monster](https://github.com/Digital-Sqrt/Little-Monster/blob/master/Media/Little%20Monster%20-%20Wiring.png)
